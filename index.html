@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advanced Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="midnight">
+
+<div class="top-bar">
+
+    <h1>
+        <i class="fa-solid fa-calculator"></i>
+        Advanced Calculator
+    </h1>
+
+    <select id="themeSelector">
+        <option value="midnight">🌑 Midnight Dark</option>
+        <option value="graphite">🌘 Graphite Dark</option>
+        <option value="ocean">💙 Ocean Blue</option>
+        <option value="purple">💜 Royal Purple</option>
+        <option value="emerald">💚 Emerald Green</option>
+        <option value="pink">🩷 Rose Pink</option>
+        <option value="light">☀️ Soft Light</option>
+        <option value="sunset">🧡 Sunset Orange</option>
+    </select>
+
+</div>
+
+<div class="container">
+
+    <!-- Calculator -->
+
+    <div class="calculator">
+
+        <input type="text" id="display" readonly>
+
+        <div id="preview"></div>
+
+        <div class="buttons">
+
+            <button class="clear" onclick="clearDisplay()">C</button>
+            <button class="delete" onclick="deleteLast()">⌫</button>
+            <button class="operator" onclick="appendValue('%')">%</button>
+            <button class="operator" onclick="appendValue('/')">÷</button>
+
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button class="operator" onclick="appendValue('*')">×</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button class="operator" onclick="appendValue('-')">−</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button class="operator" onclick="appendValue('+')">+</button>
+
+            <button onclick="appendValue('0')">0</button>
+            <button onclick="appendValue('.')">.</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+        </div>
+
+    </div>
+
+    <!-- History -->
+
+    <div class="history">
+
+        <div class="history-header">
+
+            <h3>Calculation History</h3>
+
+            <button id="clearHistoryBtn"
+                onclick="clearHistory()">
+                Clear
+            </button>
+
+        </div>
+
+        <ul id="historyList"></ul>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>
+        © 2026 | Designed & Developed by Sameer Pal |
+        <a href="#" onclick="showAbout(); return false;">
+            About Project
+        </a>
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
